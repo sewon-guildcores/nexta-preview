@@ -1,0 +1,3 @@
+Fonts in this folder are licensed under the SIL Open Font License 1.1 (https://openfontlicense.org).
+- Manrope (Medium, Bold): Copyright The Manrope Project Authors (https://github.com/sharanda/manrope)
+- Zen Kaku Gothic New (Medium, Bold): Copyright The Zen Kaku Gothic Project Authors (https://github.com/googlefonts/zen-kakugothic)
